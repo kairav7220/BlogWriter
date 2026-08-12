@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://blogwriter-ctmkx9eemzznsduseewk7c.streamlit.app/" target="_blank">
+  <a href="https://blogwriter-5useyetbijcjdfhqwx4mf3.streamlit.app/" target="_blank">
     <img src="https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live Demo"/>
   </a>
 </p>
