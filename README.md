@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=BlogWriter&fontSize=50&fontAlignY=35&desc=Automated%20Blog%20Post%20Generator&descAlignY=55" />
+  <a href="https://blogwriter-5useyetbijcjdfhqwx4mf3.streamlit.app/" target="_blank">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=BlogWriter&fontSize=50&fontAlignY=35&desc=Automated%20Blog%20Post%20Generator&descAlignY=55" />
+  </a>
 </p>
 
 <p align="center">
