@@ -1,4 +1,4 @@
 langchain-mistralai
-ddgs
+ddgs>=9.14.4
 streamlit
 mistral-common

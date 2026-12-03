@@ -25,8 +25,11 @@ SYSTEM_PROMPT = (
 
 def search_web(query: str, max_results: int = 5) -> list[dict]:
     '''Search the live web for the given query and return results.'''
-    with DDGS() as ddgs:
-        return list(ddgs.text(query, max_results=max_results))
+    try:
+        with DDGS(timeout=20) as ddgs:
+            return list(ddgs.text(query, max_results=max_results))
+    except Exception:
+        return []
 
 
 def generate_blog(topic: str) -> tuple[str, list[dict]]:
