@@ -4,7 +4,7 @@ from langchain_mistralai import ChatMistralAI
 from langchain_core.prompts import ChatPromptTemplate
 from mistral_common.tokens.tokenizers.mistral import MistralTokenizer
 
-llm = ChatMistralAI(model='mistral-small-latest', temperature=0.9, api_key=st.secrets['MISTRAL_API_KEY'])
+llm = ChatMistralAI(model='ministral-8b-2512', temperature=0.9, api_key=st.secrets['MISTRAL_API_KEY'])
 
 _tokenizer = None
 
