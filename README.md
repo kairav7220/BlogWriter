@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <a href="https://blogwriter-5useyetbijcjdfhqwx4mf3.streamlit.app/" target="_blank">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=BlogWriter&fontSize=50&fontAlignY=35&desc=Automated%20Blog%20Post%20Generator&descAlignY=55" />
   </a>
@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="#features">Features</a> Â·
-  <a href="#how-it-works">How It Works</a> Â·
-  <a href="#quick-start">Quick Start</a> Â·
+  <a href="#features">Features</a> ·
+  <a href="#how-it-works">How It Works</a> ·
+  <a href="#quick-start">Quick Start</a> ·
   <a href="#project-structure">Structure</a>
 </p>
 
@@ -55,11 +55,13 @@ pip install -r requirements.txt
 ```
 
 
+Set your Groq API key in `.streamlit/secrets.toml` (or `.env`):
+
 ```toml
 GROQ_API_KEY="gsk_..."
 ```
 
-> Never commit this file â€” it is already in `.gitignore`.
+> Never commit this file — it is already in `.gitignore`.
 
 Run the app:
 
@@ -84,5 +86,5 @@ BlogWriter/
 
 ## License
 
-MIT Â© [kairav7220](https://github.com/kairav7220)
+MIT © [kairav7220](https://github.com/kairav7220)
 
