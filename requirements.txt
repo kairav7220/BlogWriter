@@ -1,4 +1,4 @@
-langchain-mistralai
+langchain-groq
 ddgs>=9.14.4
 streamlit
-mistral-common
+python-dotenv

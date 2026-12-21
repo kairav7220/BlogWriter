@@ -1,20 +1,30 @@
+﻿import os
+
 import streamlit as st
 from ddgs import DDGS
-from langchain_mistralai import ChatMistralAI
+from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
-from mistral_common.tokens.tokenizers.mistral import MistralTokenizer
+from langchain_groq import ChatGroq
 
-llm = ChatMistralAI(model='ministral-8b-2512', temperature=0.9, api_key=st.secrets['MISTRAL_API_KEY'])
+load_dotenv()
 
-_tokenizer = None
+
+def _get(key: str, default=None):
+    try:
+        return st.secrets[key]
+    except Exception:
+        return os.getenv(key, default)
+
+
+llm = ChatGroq(
+    model='qwen/qwen3.8-27b',
+    temperature=0.9,
+    api_key=_get('GROQ_API_KEY'),
+)
 
 
 def count_tokens(text: str) -> int:
-    """Count tokens using Mistral's real tokenizer (tekken v3)."""
-    global _tokenizer
-    if _tokenizer is None:
-        _tokenizer = MistralTokenizer.v3(is_tekken=True).instruct_tokenizer.tokenizer
-    return len(_tokenizer.encode(text, bos=False, eos=False))
+    return max(1, len(text) // 4)
 
 SYSTEM_PROMPT = (
     'You are an expert content and blog writer. Write a high-quality, engaging '
@@ -33,7 +43,7 @@ def search_web(query: str, max_results: int = 5) -> list[dict]:
 
 
 def generate_blog(topic: str) -> tuple[str, list[dict]]:
-    """Research the topic on the web, then write a blog post with Mistral.
+    """Research the topic on the web, then write a blog post.
 
     Returns a tuple of (blog_post, sources) so the UI can show citations.
     """
