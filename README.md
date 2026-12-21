@@ -54,7 +54,6 @@ cd BlogWriter
 pip install -r requirements.txt
 ```
 
-Set your Groq API key in `.streamlit/secrets.toml` (or `.env`):
 
 ```toml
 GROQ_API_KEY="gsk_..."
@@ -72,15 +71,15 @@ streamlit run frontend.py
 
 ```
 BlogWriter/
-â”œâ”€â”€ frontend.py          # Streamlit UI (theme, actions, session state)
+├── frontend.py          # Streamlit UI (theme, actions, session state)
 ├── backend.py           # Web search, Groq generation, token estimate
-â”œâ”€â”€ requirements.txt     # Python dependencies
-â”œâ”€â”€ CONTRIBUTING.md      # Contribution guide
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ .streamlit/
-â”‚   â”œâ”€â”€ config.toml      # App theme
-â”‚   â””â”€â”€ secrets.toml     # Your API key (gitignored)
-â””â”€â”€ LICENSE
+├── requirements.txt     # Python dependencies
+├── CONTRIBUTING.md      # Contribution guide
+├── .gitignore
+├── .streamlit/
+│   ├── config.toml      # App theme
+│   └── secrets.toml     # Your API key (gitignored)
+└── LICENSE
 ```
 
 ## License
